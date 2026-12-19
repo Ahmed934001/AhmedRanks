@@ -1,0 +1,47 @@
+.plans {
+  background:radial-gradient(ellipse 55% 38% at 50% 30%,#10454085,transparent),#0b1423;
+  color:#c3cfdd;overflow:clip;padding:0 20px 58px;
+}
+.plans-intro {position:relative;text-align:center;padding:clamp(44px,5vw,76px) 0 26px;isolation:isolate}
+.plans-intro svg {position:absolute;top:0;width:40vw;left:-4vw;stroke:#53ffcf;fill:none;stroke-width:.8;opacity:.32;z-index:-1;mask-image:linear-gradient(90deg,black,transparent)}
+.plans-intro svg+svg {left:auto;right:-4vw;transform:scaleX(-1)}
+.plan-label,.pick {color:#84f3cb;font:700 .73rem/1.5 var(--font-body);text-transform:uppercase;letter-spacing:.19em}
+.plans h1 {font-size:clamp(2.25rem,5vw,4.3rem);letter-spacing:-.055em;color:white;margin:12px auto 16px}
+.plans h1 span,.linkedin-plan a,.plan-help a {color:#76f4c2}
+.plans-intro p {max-width:540px;margin:auto;font-size:clamp(.98rem,1.5vw,1.13rem);text-wrap:balance}
+.plan-switch {display:flex;margin:0 auto 40px;padding:5px;border:1px solid #99e8db4a;border-radius:40px;background:#071421;max-width:342px;box-shadow:inset 0 3px 6px #020918aa}
+.plan-switch label {flex:1;position:relative;text-align:center;cursor:pointer}
+.plan-switch input {position:absolute;opacity:0;width:100%;height:100%;inset:0;cursor:pointer}
+.plan-switch span {display:block;padding:11px 6px;border-radius:32px;font-weight:650;font-size:.92rem}
+.plan-switch input:checked+span,.featured .choose {background:linear-gradient(120deg,#96ffdb,#42dfb3);color:#062b2a;box-shadow:inset 0 1px #fff9,0 5px 18px #26bd9333}
+.plan-switch input:focus-visible+span {outline:3px solid white;outline-offset:2px}
+.plan-set,.linkedin-plan {max-width:1150px;margin:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.plan-picker:has([value=marketing]:checked) .plan-set:last-child,
+.plan-picker:has([value=websites]:checked) .plan-set:first-of-type {display:none}
+#top .plans .package {--zoom:1.021;--rim:#9db8d040;--edge:#07111c;--shine:#ffffff35;min-width:0;padding:clamp(20px,2.2vw,34px);border-radius:26px;background:linear-gradient(145deg,#203448,#132135 48%,#101c2c)}
+#top .plans .featured {--rim:#64ebbcbd;--edge:#0c453e;background:radial-gradient(ellipse at 90% 0%,#19856c73,transparent 48%),linear-gradient(155deg,#153d40,#102832 60%,#112232)}
+.tier,.choose,.linkedin-plan {display:flex;align-items:center;justify-content:space-between}
+.tier {color:#83ebc9;margin-bottom:16px}
+.pick {letter-spacing:.07em;font-size:.66rem;border:1px solid #85efcb66;padding:5px 10px;border-radius:20px;background:#07281f55}
+.package h3,.linkedin-plan h2 {color:white;font-size:1.45rem;margin-bottom:8px}
+.package p {font-size:.92rem;line-height:1.55;min-height:4.65em;margin:0}
+.cost {display:flex;align-items:baseline;gap:7px;flex-wrap:wrap;font:800 clamp(1.65rem,2.5vw,2.22rem)/1.2 var(--font-head);color:white;letter-spacing:-.045em}
+.cost span,.cost small {color:#b7cbd7;font:600 .78rem var(--font-body);letter-spacing:0}
+.choose {margin:23px 0;padding:12px 17px;border-radius:14px;background:#ffffff09;border:1px solid #aadfd456;color:white;font-weight:700;font-size:.94rem}
+.choose span {font-size:1.35rem;line-height:1}
+.choose:hover {background:#acffe2;color:#062b2a}
+#main.plans .price-list {padding:20px 0 0;border-top:1px solid #dafff323;margin:0;display:grid;gap:12px}
+#main.plans .price-list li {color:#dbe6ed;font-size:.9rem;line-height:1.5}
+#main.plans .price-list li i {color:#70eec1}
+.terms,.plan-help {grid-column:1/-1;text-align:center;font-size:.93rem;margin:4px 0 0}
+.linkedin-plan {margin:40px auto 28px;flex-wrap:wrap;padding:26px 32px;background:linear-gradient(115deg,#172a40,#103536);border-radius:20px}
+.linkedin-plan p {margin:0}
+.linkedin-plan a,.plan-help a {font-weight:700}
+@media(max-width:960px){
+  .plan-set,.linkedin-plan {max-width:560px;grid-template-columns:1fr}
+  .package p {min-height:0;margin-bottom:22px}
+  .linkedin-plan {padding:24px}
+  .plan-switch {margin-bottom:26px}
+  .plans {padding-inline:16px}
+  .plans-intro svg {width:68vw;opacity:.17}
+}
